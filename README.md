@@ -26,12 +26,6 @@ An automated NLP text classification pipeline over TF-IDF representations compar
 
 ---
 
-### Production experience
-
-**Junior Machine Learning Engineer — ospiad.com** *(Mar 2026 – Present)*  
-Designed and deployed a production AI chatbot serving live user queries through automated NLP-based response generation. Built and maintained end-to-end ML and NLP pipelines, supported model iteration and backend service integration, and optimized inference performance for scalable deployment.
-
----
 
 ### Research & publications
 
